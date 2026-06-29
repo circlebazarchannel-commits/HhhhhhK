@@ -1,0 +1,6 @@
+{
+  "name": "Restored App",
+  "description": "Restored application from GitHub repository",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
